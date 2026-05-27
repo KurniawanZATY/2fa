@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Authenticator-Wanbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              background: 'hsl(var(--background))',
+              surface: 'hsl(var(--surface))',
+              foreground: 'hsl(var(--foreground))',
+              'muted-foreground': 'hsl(var(--muted-foreground))',
+              primary: {
+                DEFAULT: 'hsl(var(--primary))',
+                foreground: 'hsl(var(--primary-foreground))',
+              },
+              accent: {
+                DEFAULT: 'hsl(var(--accent))',
+              },
+              border: 'hsl(var(--border))',
+              ring: 'hsl(var(--ring))',
+              destructive: 'hsl(var(--destructive))',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --background: 0 0% 100%;
+        --surface: 210 40% 98%;
+        --foreground: 222.2 84% 4.9%;
+        --muted-foreground: 215.4 16.3% 46.9%;
+        --primary: 217.2 91.2% 59.8%;
+        --primary-foreground: 210 40% 98%;
+        --accent: 262.1 83.3% 57.8%;
+        --border: 214.3 31.8% 91.4%;
+        --ring: 217.2 91.2% 59.8%;
+        --destructive: 0 84.2% 60.2%;
+      }
+ 
+      .dark {
+        --background: 222.2 84% 4.9%;
+        --surface: 217.2 32.6% 17.5%;
+        --foreground: 210 40% 98%;
+        --muted-foreground: 215.4 16.3% 56.9%;
+        --primary: 217.2 91.2% 59.8%;
+        --primary-foreground: 210 40% 98%;
+        --accent: 262.1 83.3% 57.8%;
+        --border: 217.2 32.6% 17.5%;
+        --ring: 217.2 91.2% 59.8%;
+        --destructive: 0 62.8% 30.6%;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "clsx": "https://esm.sh/clsx@^2.1.1",
+    "otpauth": "https://esm.sh/otpauth@^9.4.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-background">
+    <div id="root"></div>
+    <script type="module" src="./index.jsx"></script>
+  </body>
+</html>

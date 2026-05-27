@@ -1,0 +1,5 @@
+{
+  "name": "Authenticator-Wanbot",
+  "description": "A secure, client-side 2FA TOTP generator with a modern UI. Generates codes compatible with Google Authenticator.",
+  "requestFramePermissions": []
+}
